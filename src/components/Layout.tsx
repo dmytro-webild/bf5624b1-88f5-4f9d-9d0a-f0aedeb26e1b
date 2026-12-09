@@ -1,4 +1,5 @@
 import { Outlet } from "react-router-dom";
+import CookieConsent from "./CookieConsent";
 
 export default function Layout() {
   return (
@@ -9,6 +10,7 @@ export default function Layout() {
       <main className="flex-grow">
         <Outlet />
       </main>
+      <CookieConsent />
     </div>
   );
 }
