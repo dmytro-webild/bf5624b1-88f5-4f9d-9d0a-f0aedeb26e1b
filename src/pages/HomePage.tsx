@@ -9,7 +9,7 @@ export default function HomePage() {
     <>
       <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents" data-scene>
         <HeroScreenWell
-          brand="Webnox Stubios"
+          brand="Webnox Studios"
           screens={[
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/watch-maison.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/car-showroom.mp4",
@@ -28,7 +28,7 @@ export default function HomePage() {
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/ecommerce-dark.mp4"
           ]}
           intro={{
-            title: "Webnox Stubios",
+            title: "Webnox Studios",
             description: "A web design studio. We build websites people fall into."
           }}
           chapters={[
@@ -195,7 +195,7 @@ export default function HomePage() {
           description="Founders and teams on what changed once their new site went live."
           items={[
             {
-              quote: "Webnox Stubios understood that a watch is sold on detail. The site carries the same precision, and enquiries from new markets have nearly tripled.",
+              quote: "Webnox Studios understood that a watch is sold on detail. The site carries the same precision, and enquiries from new markets have nearly tripled.",
               name: "Julien Moreau",
               role: "Founder & CEO, Vauclair",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/portrait-smiling-man-with-beard-1600.webp",
