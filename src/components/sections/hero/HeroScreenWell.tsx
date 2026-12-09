@@ -80,16 +80,20 @@ function makeLogoGeometry(count: number, width: number) {
     ctx.fillRect(0, 0, size, size);
     ctx.strokeStyle = "#fff";
     ctx.fillStyle = "#fff";
-    ctx.lineWidth = 64;
+    ctx.lineWidth = 60;
     ctx.lineCap = "round";
     ctx.lineJoin = "round";
     ctx.beginPath();
-    ctx.moveTo(100, 150);
-    ctx.lineTo(178, 360);
-    ctx.lineTo(256, 235);
-    ctx.lineTo(334, 360);
-    ctx.lineTo(412, 150);
+    ctx.moveTo(96, 145);
+    ctx.lineTo(176, 368);
+    ctx.lineTo(256, 230);
+    ctx.lineTo(336, 368);
+    ctx.lineTo(416, 145);
     ctx.stroke();
+
+    ctx.beginPath();
+    ctx.arc(256, 130, 26, 0, Math.PI * 2);
+    ctx.fill();
   };
 
   const canvas = document.createElement("canvas");
