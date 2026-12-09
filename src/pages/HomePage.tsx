@@ -9,7 +9,7 @@ export default function HomePage() {
     <>
       <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents" data-scene>
         <HeroScreenWell
-          brand="Undertow Studio"
+          brand="Webnox Stubios"
           screens={[
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/watch-maison.mp4",
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/car-showroom.mp4",
@@ -28,7 +28,7 @@ export default function HomePage() {
             "https://storage.googleapis.com/webild/default/templates/web-design-studio/wall/ecommerce-dark.mp4"
           ]}
           intro={{
-            title: "Undertow",
+            title: "Webnox Stubios",
             description: "A web design studio. We build websites people fall into."
           }}
           chapters={[
@@ -195,7 +195,7 @@ export default function HomePage() {
           description="Founders and teams on what changed once their new site went live."
           items={[
             {
-              quote: "Undertow understood that a watch is sold on detail. The site carries the same precision, and enquiries from new markets have nearly tripled.",
+              quote: "Webnox Stubios understood that a watch is sold on detail. The site carries the same precision, and enquiries from new markets have nearly tripled.",
               name: "Julien Moreau",
               role: "Founder & CEO, Vauclair",
               imageSrc: "https://storage.googleapis.com/webild/default/templates/web-design-agency/portrait-smiling-man-with-beard-1600.webp",
@@ -260,10 +260,10 @@ export default function HomePage() {
           label="Contact"
           title="Contact us"
           description="Tell us about the site you want people to fall into. We reply within one working day."
-          email="hello@undertow.studio"
+          email=""
           cta={{
             text: "Start a project",
-            href: "mailto:hello@undertow.studio"
+            href: ""
           }}
           roomSrc="https://storage.googleapis.com/webild/default/templates/web-design-studio/contact/studio.webp"
           roomAlt="A dark concrete studio, an iMac on a lit steel desk in the middle of the room"
