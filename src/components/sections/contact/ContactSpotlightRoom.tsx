@@ -1,12 +1,14 @@
 import { useEffect, useRef } from "react";
 import MarkerText from "@/components/kit/MarkerText";
+import { useSiteForm } from "@/components/kit/submitForm";
+import { Send, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
 
 type ContactSpotlightRoomProps = {
   label: string;
   title: string;
   description: string;
-  email: string;
-  cta: { text: string; href: string };
+  email?: string;
+  cta?: { text: string; href: string };
   roomSrc: string;
   roomAlt: string;
 };
@@ -16,9 +18,10 @@ const SPOT_STOPS = [0, 0.05, 0.1, 0.15, 0.2, 0.3, 0.4, 0.5, 0.7, 1];
 const SPOT_FOLLOW = 0.16;
 const spotFactor = (t: number) => SPOT_FLOOR + (1 - SPOT_FLOOR) * Math.pow(1 - Math.min(1, t), 4);
 
-const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, roomAlt }: ContactSpotlightRoomProps) => {
+const ContactSpotlightRoom = ({ label, title, description, email, roomSrc, roomAlt }: ContactSpotlightRoomProps) => {
   const sectionRef = useRef<HTMLElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  const form = useSiteForm();
 
   useEffect(() => {
     const section = sectionRef.current;
@@ -132,26 +135,117 @@ const ContactSpotlightRoom = ({ label, title, description, email, cta, roomSrc, 
   }, [roomSrc]);
 
   return (
-    <section ref={sectionRef} className="relative h-svh min-h-[40rem] w-full overflow-hidden bg-black text-white" aria-label={label}>
+    <section ref={sectionRef} className="relative min-h-svh w-full overflow-hidden bg-black text-white py-28 md:py-40 px-6 md:px-12 flex flex-col items-center justify-center" aria-label={label}>
       <canvas ref={canvasRef} role="img" aria-label={roomAlt} className="absolute inset-0 size-full" />
       <div className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-black/70 to-transparent" />
+      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/80 to-transparent" />
 
-      <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-center gap-6 px-6 pt-[14vh] text-center">
-        <p className="text-xs uppercase tracking-[0.25em] text-white/60">{label}</p>
-        <MarkerText as="h2" className="text-platinum font-(family-name:--font-heading) text-[clamp(3.5rem,9vw,9rem)] leading-[0.9] tracking-tight">
+      <div className="relative z-10 mx-auto w-full max-w-2xl flex flex-col items-center gap-6 text-center">
+        <p className="text-xs uppercase tracking-[0.25em] text-white/50">{label}</p>
+        <MarkerText as="h2" className="text-platinum font-(family-name:--font-heading) text-[clamp(3rem,7vw,7rem)] leading-[0.9] tracking-tight">
           {title}
         </MarkerText>
-        <p className="max-w-lg text-base text-white/70 md:text-lg">{description}</p>
-        <div className="mt-2 flex flex-wrap items-center justify-center gap-3">
-          <a href={cta.href} className="rounded-full bg-white px-7 py-3.5 text-sm font-medium text-black transition-transform duration-300 hover:scale-[1.04]">
-            {cta.text}
-          </a>
-          <a
-            href={`mailto:${email}`}
-            className="rounded-full border border-white/25 px-7 py-3.5 text-sm font-medium text-white backdrop-blur-sm transition-colors duration-300 hover:bg-white/10"
-          >
-            {email}
-          </a>
+        <p className="max-w-md text-base text-white/60 md:text-lg">{description}</p>
+
+        <div className="relative w-full mt-4 overflow-hidden rounded-3xl border border-white/10 bg-white/[0.03] backdrop-blur-xl p-6 md:p-10 shadow-[inset_0_0_0_1px_rgba(255,255,255,0.075),inset_0_0_5vw_rgba(255,255,255,0.05)] bg-[radial-gradient(140%_107%_at_50%_10%,transparent_40%,rgba(255,255,255,0.05)_75%,rgba(255,255,255,0.1)_100%)] transition-colors duration-500 hover:border-white/20 text-left">
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 [background-image:linear-gradient(to_right,rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.04)_1px,transparent_1px)] [background-position:center] [background-size:24px_24px] [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_80%)]" />
+          <div className="relative z-10">
+            {form.sent ? (
+              <div className="flex flex-col items-center justify-center text-center py-8 gap-3">
+                <div className="rounded-full bg-emerald-500/15 border border-emerald-500/20 p-3 text-emerald-400">
+                  <CheckCircle2 className="h-8 w-8" />
+                </div>
+                <h3 className="text-platinum font-(family-name:--font-heading) text-2xl tracking-tight text-white">Message received!</h3>
+                <p className="text-sm text-white/60 max-w-md">
+                  Thank you for reaching out. We reply within one working day.
+                </p>
+              </div>
+            ) : (
+              <form onSubmit={form.onSubmit} className="flex flex-col gap-5">
+                {form.honeypot}
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                  <div className="flex flex-col gap-2">
+                    <label htmlFor="contact-name" className="font-mono text-xs uppercase tracking-[0.2em] text-white/50">
+                      Name
+                    </label>
+                    <input
+                      id="contact-name"
+                      name="name"
+                      type="text"
+                      required
+                      placeholder="Alex Morgan"
+                      className="w-full rounded-2xl border border-white/12 bg-white/[0.04] px-4 py-3 text-sm text-white placeholder:text-white/30 focus:border-white/35 focus:bg-white/[0.08] focus:outline-none transition-colors duration-300"
+                    />
+                  </div>
+
+                  <div className="flex flex-col gap-2">
+                    <label htmlFor="contact-email" className="font-mono text-xs uppercase tracking-[0.2em] text-white/50">
+                      Email
+                    </label>
+                    <input
+                      id="contact-email"
+                      name="email"
+                      type="email"
+                      required
+                      placeholder=""
+                      className="w-full rounded-2xl border border-white/12 bg-white/[0.04] px-4 py-3 text-sm text-white placeholder:text-white/30 focus:border-white/35 focus:bg-white/[0.08] focus:outline-none transition-colors duration-300"
+                    />
+                  </div>
+                </div>
+
+                <div className="flex flex-col gap-2">
+                  <label htmlFor="contact-message" className="font-mono text-xs uppercase tracking-[0.2em] text-white/50">
+                    Project details
+                  </label>
+                  <textarea
+                    id="contact-message"
+                    name="message"
+                    required
+                    rows={4}
+                    placeholder="Tell us about the site you want people to fall into..."
+                    className="w-full rounded-2xl border border-white/12 bg-white/[0.04] px-4 py-3 text-sm text-white placeholder:text-white/30 focus:border-white/35 focus:bg-white/[0.08] focus:outline-none transition-colors duration-300 resize-none"
+                  />
+                </div>
+
+                {form.failed && (
+                  <div className="flex items-center gap-2 text-rose-400 text-xs bg-rose-500/10 border border-rose-500/20 p-3.5 rounded-2xl">
+                    <AlertCircle className="h-4 w-4 shrink-0" />
+                    <span>{form.error || "Could not send message. Please try again."}</span>
+                  </div>
+                )}
+
+                <div className="flex flex-col sm:flex-row items-center justify-between gap-4 mt-2">
+                  <button
+                    type="submit"
+                    disabled={form.sending}
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-white px-8 py-3.5 text-sm font-medium text-black transition-transform duration-300 hover:scale-[1.04] active:scale-[0.98] disabled:opacity-50 cursor-pointer"
+                  >
+                    {form.sending ? (
+                      <>
+                        <Loader2 className="h-4 w-4 animate-spin" />
+                        <span>Sending...</span>
+                      </>
+                    ) : (
+                      <>
+                        <span>Send message</span>
+                        <Send className="h-4 w-4" />
+                      </>
+                    )}
+                  </button>
+
+                  {email && (
+                    <a
+                      href={`mailto:${email}`}
+                      className="text-xs font-mono text-white/50 hover:text-white transition-colors duration-300"
+                    >
+                      or email {email}
+                    </a>
+                  )}
+                </div>
+              </form>
+            )}
+          </div>
         </div>
       </div>
     </section>
