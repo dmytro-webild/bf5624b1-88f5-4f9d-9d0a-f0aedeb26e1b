@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom";
 import MarkerText from "@/components/kit/MarkerText";
+import WebnoxLogo from "@/components/ui/Logo";
+import SeoHead from "@/components/seo/SeoHead";
 import { Sparkles, Compass, ShieldCheck, Zap, ArrowRight, Check } from "lucide-react";
 
 export default function AboutPage() {
@@ -57,12 +59,19 @@ export default function AboutPage() {
 
   return (
     <div className="min-h-screen bg-black text-white pt-28 pb-20 px-6 md:px-12 relative overflow-hidden">
+      <SeoHead
+        title="About Us | Webnox Studios - Premium Web Design Studio"
+        description="Learn about Webnox Studios, our philosophy of craft without compromise, kinetic 3D WebGL development, and 100% SEO, AEO, and GEO optimization."
+      />
       {/* Background ambient glow & grid pattern */}
       <div className="pointer-events-none absolute inset-0 [background-image:linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] [background-size:32px_32px] [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_85%)]" />
 
       <div className="relative z-10 max-w-6xl mx-auto space-y-24">
         {/* Hero Section */}
-        <div className="text-center space-y-6 max-w-3xl mx-auto pt-8">
+        <div className="text-center space-y-6 max-w-3xl mx-auto pt-8 flex flex-col items-center">
+          <div className="mb-2">
+            <WebnoxLogo className="h-8 w-auto" variant="dark" showText={false} />
+          </div>
           <p className="font-mono text-xs uppercase tracking-[0.25em] text-white/50">
             About Webnox Studios
           </p>

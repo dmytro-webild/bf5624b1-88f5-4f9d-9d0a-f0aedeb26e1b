@@ -3,10 +3,16 @@ import ServicesParticleBento from "@/components/sections/features/ServicesPartic
 import ProjectsCurvedReel from "@/components/sections/gallery/ProjectsCurvedReel";
 import TestimonialDragCarousel from "@/components/sections/testimonial/TestimonialDragCarousel";
 import ContactSpotlightRoom from "@/components/sections/contact/ContactSpotlightRoom";
+import AeoGeoKnowledge from "@/components/sections/seo/AeoGeoKnowledge";
+import SeoHead from "@/components/seo/SeoHead";
 
 export default function HomePage() {
   return (
     <>
+      <SeoHead
+        title="Webnox Studios | Premium Web Design, 3D WebGL & Digital Engineering Agency"
+        description="Webnox Studios is a premier digital agency and web engineering studio. We craft high-performance 3D WebGL experiences, custom websites, and e-commerce platforms 100% optimized for SEO, AEO, and GEO."
+      />
       <div id="hero" data-webild-section="HeroScreenWell" data-webild-section-id="HeroScreenWell-1" data-section="hero" className="contents" data-scene>
         <HeroScreenWell
           brand="Webnox Studios"
@@ -253,6 +259,10 @@ export default function HomePage() {
           }}
           dragText="Drag"
         />
+      </div>
+
+      <div id="aeo-geo" data-webild-section="AeoGeoKnowledge" data-webild-section-id="AeoGeoKnowledge-1" data-section="faq">
+        <AeoGeoKnowledge />
       </div>
 
       <div id="contact" data-webild-section="ContactSpotlightRoom" data-webild-section-id="ContactSpotlightRoom-1" data-section="contact" data-scene>

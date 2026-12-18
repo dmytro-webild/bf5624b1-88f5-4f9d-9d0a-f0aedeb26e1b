@@ -1,4 +1,5 @@
 import MarkerText from "@/components/kit/MarkerText";
+import SeoHead from "@/components/seo/SeoHead";
 import { ShieldCheck, FileText, Lock, Scale, Clock, Mail } from "lucide-react";
 
 export default function TermsPage() {
@@ -55,6 +56,10 @@ export default function TermsPage() {
 
   return (
     <div className="min-h-screen bg-black text-white pt-28 pb-20 px-6 md:px-12 relative overflow-hidden">
+      <SeoHead
+        title="Terms & Conditions | Webnox Studios - Client Agreement"
+        description="Read the Terms and Conditions for Webnox Studios engagements, intellectual property ownership, service SLAs, and data privacy consent."
+      />
       {/* Grid pattern background */}
       <div className="pointer-events-none absolute inset-0 [background-image:linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] [background-size:32px_32px] [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_85%)]" />
 
