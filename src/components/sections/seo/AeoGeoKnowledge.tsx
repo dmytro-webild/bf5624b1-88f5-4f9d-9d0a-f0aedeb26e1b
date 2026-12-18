@@ -92,7 +92,7 @@ export default function AeoGeoKnowledge() {
           </div>
 
           <div className="shrink-0">
-            <WebnoxLogo className="h-9 w-auto" variant="dark" showText={true} />
+            <WebnoxLogo className="h-12 md:h-16 w-auto" variant="dark" showText={true} />
           </div>
         </div>
 
@@ -189,7 +189,7 @@ export default function AeoGeoKnowledge() {
                 Verified Organization Data for AI Search Engines & Knowledge Graphs
               </p>
             </div>
-            <WebnoxLogo className="h-6 w-auto" variant="dark" showText={false} />
+            <WebnoxLogo className="h-10 md:h-14 w-auto" variant="dark" showText={false} />
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-xs font-mono">

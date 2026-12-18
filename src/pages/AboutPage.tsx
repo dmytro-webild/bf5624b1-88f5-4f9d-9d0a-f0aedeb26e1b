@@ -70,7 +70,7 @@ export default function AboutPage() {
         {/* Hero Section */}
         <div className="text-center space-y-6 max-w-3xl mx-auto pt-8 flex flex-col items-center">
           <div className="mb-2">
-            <WebnoxLogo className="h-8 w-auto" variant="dark" showText={false} />
+            <WebnoxLogo className="h-16 md:h-24 w-auto" variant="dark" showText={true} />
           </div>
           <p className="font-mono text-xs uppercase tracking-[0.25em] text-white/50">
             About Webnox Studios
