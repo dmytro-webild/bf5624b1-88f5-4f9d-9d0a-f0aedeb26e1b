@@ -208,6 +208,19 @@ const ContactSpotlightRoom = ({ label, title, description, email, roomSrc, roomA
                   />
                 </div>
 
+                <div className="flex items-start gap-3 py-1">
+                  <input
+                    id="contact-consent"
+                    name="consent"
+                    type="checkbox"
+                    required
+                    className="mt-0.5 h-4 w-4 shrink-0 rounded border border-white/20 bg-white/10 accent-white text-black focus:ring-1 focus:ring-white/50 cursor-pointer"
+                  />
+                  <label htmlFor="contact-consent" className="text-xs text-white/60 leading-relaxed cursor-pointer select-none">
+                    I agree to the processing of my details and consent to Webnox Studios contacting me regarding my project inquiry.
+                  </label>
+                </div>
+
                 {form.failed && (
                   <div className="flex items-center gap-2 text-rose-400 text-xs bg-rose-500/10 border border-rose-500/20 p-3.5 rounded-2xl">
                     <AlertCircle className="h-4 w-4 shrink-0" />
