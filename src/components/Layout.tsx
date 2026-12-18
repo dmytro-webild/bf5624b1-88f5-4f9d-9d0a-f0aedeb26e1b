@@ -73,7 +73,7 @@ export default function Layout() {
           <div className="hidden md:flex items-center gap-4">
             <div className="flex items-center gap-3 mr-2 border-r border-white/15 pr-4">
               <a
-                href="https://www.instagram.com/webnoxstudios?knvt=MWtzbm9tMXhpMTRveA%3D%3D"
+                href="https://www.instagram.com/webnoxstudios"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-white/70 hover:text-white transition-colors duration-200 p-1.5 hover:bg-white/10 rounded-full"
@@ -83,7 +83,7 @@ export default function Layout() {
                 <Instagram className="h-4.5 w-4.5" />
               </a>
               <a
-                href="https://www.linkedin.com/company/webnoxstudios"
+                href="https://www.linkdin.com/in/webnox studios"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-white/70 hover:text-white transition-colors duration-200 p-1.5 hover:bg-white/10 rounded-full"
@@ -138,7 +138,7 @@ export default function Layout() {
               </Link>
               <div className="flex items-center justify-center gap-6 pt-3 border-t border-white/10">
                 <a
-                  href="https://www.instagram.com/webnoxstudios?knvt=MWtzbm9tMXhpMTRveA%3D%3D"
+                  href="https://www.instagram.com/webnoxstudios"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 text-sm text-white/70 hover:text-white transition-colors py-1"
@@ -147,7 +147,7 @@ export default function Layout() {
                   <span>Instagram</span>
                 </a>
                 <a
-                  href="https://www.linkedin.com/company/webnoxstudios"
+                  href="https://www.linkdin.com/in/webnox studios"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 text-sm text-white/70 hover:text-white transition-colors py-1"
@@ -180,7 +180,7 @@ export default function Layout() {
               </p>
               <div className="flex items-center gap-3 pt-2">
                 <a
-                  href="https://www.instagram.com/webnoxstudios?knvt=MWtzbm9tMXhpMTRveA%3D%3D"
+                  href="https://www.instagram.com/webnoxstudios"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-2.5 rounded-full border border-white/10 bg-white/5 text-white/70 hover:text-white hover:border-white/30 hover:bg-white/10 transition-all"
@@ -190,7 +190,7 @@ export default function Layout() {
                   <Instagram className="h-4 w-4" />
                 </a>
                 <a
-                  href="https://www.linkedin.com/company/webnoxstudios"
+                  href="https://www.linkdin.com/in/webnox studios"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-2.5 rounded-full border border-white/10 bg-white/5 text-white/70 hover:text-white hover:border-white/30 hover:bg-white/10 transition-all"
@@ -235,7 +235,7 @@ export default function Layout() {
               <ul className="space-y-2 text-sm text-white/70">
                 <li>
                   <a
-                    href="https://www.instagram.com/webnoxstudios?knvt=MWtzbm9tMXhpMTRveA%3D%3D"
+                    href="https://www.instagram.com/webnoxstudios"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 hover:text-white transition-colors"
@@ -246,7 +246,7 @@ export default function Layout() {
                 </li>
                 <li>
                   <a
-                    href="https://www.linkedin.com/company/webnoxstudios"
+                    href="https://www.linkdin.com/in/webnox studios"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 hover:text-white transition-colors"

@@ -262,7 +262,7 @@ const ContactSpotlightRoom = ({ label, title, description, email, roomSrc, roomA
             <div className="flex flex-wrap items-center justify-center gap-4 pt-6 mt-6 border-t border-white/10">
               <span className="text-xs font-mono text-white/40 uppercase tracking-wider">Follow Webnox:</span>
               <a
-                href="https://www.instagram.com/webnoxstudios?knvt=MWtzbm9tMXhpMTRveA%3D%3D"
+                href="https://www.instagram.com/webnoxstudios"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs text-white/80 transition-all duration-300 hover:border-white/30 hover:bg-white/10 hover:text-white"
@@ -271,7 +271,7 @@ const ContactSpotlightRoom = ({ label, title, description, email, roomSrc, roomA
                 <span>Instagram</span>
               </a>
               <a
-                href="https://www.linkedin.com/company/webnoxstudios"
+                href="https://www.linkdin.com/in/webnox studios"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs text-white/80 transition-all duration-300 hover:border-white/30 hover:bg-white/10 hover:text-white"
