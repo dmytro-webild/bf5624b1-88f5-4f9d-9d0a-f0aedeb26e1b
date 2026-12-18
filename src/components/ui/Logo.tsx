@@ -4,11 +4,11 @@ interface LogoProps {
   showText?: boolean;
 }
 
-export function WebnoxLogo({ className = "h-9 md:h-12 w-auto", variant = "dark", showText = true }: LogoProps) {
+export function WebnoxLogo({ className = "h-12 md:h-16 w-auto", variant = "dark", showText = true }: LogoProps) {
   const logoSrc = "https://storage.googleapis.com/webild/users/user_3N5hrMw571SZPYsZNsw2FvgCAq1/uploaded-1797571996317-4rvwd5dc.png";
 
   return (
-    <div className="flex items-center gap-3 inline-flex">
+    <div className="flex items-center gap-3 md:gap-4 inline-flex">
       {/* Official WEBNOX logo image with transparent background blend */}
       <img
         src={logoSrc}
@@ -22,7 +22,7 @@ export function WebnoxLogo({ className = "h-9 md:h-12 w-auto", variant = "dark",
         }`}
       />
       {showText && (
-        <span className="font-medium text-white font-(family-name:--font-heading) text-2xl md:text-3xl tracking-tight">
+        <span className="font-semibold text-white font-(family-name:--font-heading) text-3xl md:text-4xl lg:text-5xl tracking-tight">
           Studios
         </span>
       )}

@@ -240,7 +240,7 @@ const HeroScreenWell = ({ brand, screens, intro, chapters, length = 7, scrollHin
     scene.add(floor);
 
     const logoY = floorY + 1.6;
-    const logoGeometry = makeLogoGeometry(isMobile ? 10000 : 18000, RADIUS * 0.95);
+    const logoGeometry = makeLogoGeometry(isMobile ? 10000 : 18000, RADIUS * 1.35);
     const logoHome = (logoGeometry.attributes.position.array as Float32Array).slice();
     const logoCloud = new BeadCloud(
       logoHome,

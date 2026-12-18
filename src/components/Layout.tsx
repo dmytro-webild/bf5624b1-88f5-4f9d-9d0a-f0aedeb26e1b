@@ -42,14 +42,14 @@ export default function Layout() {
 
       {/* Main Header / Navigation */}
       <header data-webild-section="Header" className="fixed top-0 inset-x-0 z-50 bg-transparent border-b border-white/10 transition-colors duration-300">
-        <div className="max-w-7xl mx-auto px-6 md:px-10 h-16 md:h-20 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-6 md:px-10 h-20 md:h-24 flex items-center justify-between">
           {/* Brand Logo */}
           <Link
             to="/"
-            className="flex items-center gap-2 group text-white tracking-tight transition-opacity duration-200 hover:opacity-90"
+            className="flex items-center gap-2 group text-white tracking-tight transition-opacity duration-200 hover:opacity-90 py-1"
             aria-label="Webnox Studios Home Page"
           >
-            <WebnoxLogo className="h-9 md:h-11 w-auto" variant="dark" showText={true} />
+            <WebnoxLogo className="h-12 md:h-16 w-auto" variant="dark" showText={true} />
           </Link>
 
           {/* Desktop Navigation Links */}
@@ -173,7 +173,7 @@ export default function Layout() {
             {/* Brand column */}
             <div className="space-y-4 md:col-span-2">
               <Link to="/" className="flex items-center gap-2 text-white" aria-label="Webnox Studios Home Page">
-                <WebnoxLogo className="h-9 w-auto" variant="dark" showText={true} />
+                <WebnoxLogo className="h-12 md:h-16 w-auto" variant="dark" showText={true} />
               </Link>
               <p className="text-xs text-white/60 leading-relaxed font-sans max-w-sm">
                 Webnox Studios is a premium web design and digital engineering agency. We craft high-performance 3D web experiences optimized for conversion, SEO, AEO, and GEO.
