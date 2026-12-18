@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Outlet, Link, useLocation } from "react-router-dom";
 import CookieConsent from "./CookieConsent";
 import WebnoxLogo from "./ui/Logo";
-import { Menu, X, ArrowRight } from "lucide-react";
+import { Menu, X, ArrowRight, Instagram, Linkedin } from "lucide-react";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -41,7 +41,7 @@ export default function Layout() {
       <ScrollToTop />
 
       {/* Main Header / Navigation */}
-      <header data-webild-section="Header" className="fixed top-0 inset-x-0 z-50 bg-black/75 backdrop-blur-md border-b border-white/10 transition-colors duration-300">
+      <header data-webild-section="Header" className="fixed top-0 inset-x-0 z-50 bg-transparent border-b border-white/10 transition-colors duration-300">
         <div className="max-w-7xl mx-auto px-6 md:px-10 h-16 md:h-20 flex items-center justify-between">
           {/* Brand Logo */}
           <Link
@@ -49,7 +49,7 @@ export default function Layout() {
             className="flex items-center gap-2 group text-white tracking-tight transition-opacity duration-200 hover:opacity-90"
             aria-label="Webnox Studios Home Page"
           >
-            <WebnoxLogo className="h-6 md:h-7 w-auto" variant="dark" showText={true} />
+            <WebnoxLogo className="h-9 md:h-11 w-auto" variant="dark" showText={true} />
           </Link>
 
           {/* Desktop Navigation Links */}
@@ -69,8 +69,30 @@ export default function Layout() {
             ))}
           </nav>
 
-          {/* Desktop CTA */}
+          {/* Desktop CTA & Social Links */}
           <div className="hidden md:flex items-center gap-4">
+            <div className="flex items-center gap-3 mr-2 border-r border-white/15 pr-4">
+              <a
+                href="https://www.instagram.com/webnoxstudios?knvt=MWtzbm9tMXhpMTRveA%3D%3D"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white/70 hover:text-white transition-colors duration-200 p-1.5 hover:bg-white/10 rounded-full"
+                aria-label="Webnox Studios Instagram"
+                title="Instagram (@webnoxstudios)"
+              >
+                <Instagram className="h-4.5 w-4.5" />
+              </a>
+              <a
+                href="https://www.linkedin.com/company/webnoxstudios"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white/70 hover:text-white transition-colors duration-200 p-1.5 hover:bg-white/10 rounded-full"
+                aria-label="Webnox Studios LinkedIn"
+                title="LinkedIn (Webnox Studios)"
+              >
+                <Linkedin className="h-4.5 w-4.5" />
+              </a>
+            </div>
             <Link
               to="/pricing"
               className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-5 py-2 text-xs font-mono uppercase tracking-wider text-white transition-all duration-300 hover:bg-white hover:text-black hover:scale-105"
@@ -106,7 +128,7 @@ export default function Layout() {
                 </Link>
               ))}
             </nav>
-            <div className="pt-2">
+            <div className="pt-2 flex flex-col gap-4">
               <Link
                 to="/pricing"
                 className="w-full inline-flex items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-medium text-black"
@@ -114,6 +136,26 @@ export default function Layout() {
                 <span>View Pricing Plans</span>
                 <ArrowRight className="h-4 w-4" />
               </Link>
+              <div className="flex items-center justify-center gap-6 pt-3 border-t border-white/10">
+                <a
+                  href="https://www.instagram.com/webnoxstudios?knvt=MWtzbm9tMXhpMTRveA%3D%3D"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 text-sm text-white/70 hover:text-white transition-colors py-1"
+                >
+                  <Instagram className="h-4.5 w-4.5 text-pink-400" />
+                  <span>Instagram</span>
+                </a>
+                <a
+                  href="https://www.linkedin.com/company/webnoxstudios"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 text-sm text-white/70 hover:text-white transition-colors py-1"
+                >
+                  <Linkedin className="h-4.5 w-4.5 text-blue-400" />
+                  <span>LinkedIn</span>
+                </a>
+              </div>
             </div>
           </div>
         )}
@@ -127,15 +169,37 @@ export default function Layout() {
       {/* Comprehensive Site Footer */}
       <footer className="border-t border-white/10 bg-black text-white py-16 px-6 md:px-12 relative overflow-hidden">
         <div className="max-w-7xl mx-auto space-y-12">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-5 gap-8 md:gap-10">
             {/* Brand column */}
-            <div className="space-y-4 md:col-span-1">
+            <div className="space-y-4 md:col-span-2">
               <Link to="/" className="flex items-center gap-2 text-white" aria-label="Webnox Studios Home Page">
-                <WebnoxLogo className="h-7 w-auto" variant="dark" showText={true} />
+                <WebnoxLogo className="h-9 w-auto" variant="dark" showText={true} />
               </Link>
-              <p className="text-xs text-white/60 leading-relaxed font-sans max-w-xs">
+              <p className="text-xs text-white/60 leading-relaxed font-sans max-w-sm">
                 Webnox Studios is a premium web design and digital engineering agency. We craft high-performance 3D web experiences optimized for conversion, SEO, AEO, and GEO.
               </p>
+              <div className="flex items-center gap-3 pt-2">
+                <a
+                  href="https://www.instagram.com/webnoxstudios?knvt=MWtzbm9tMXhpMTRveA%3D%3D"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-2.5 rounded-full border border-white/10 bg-white/5 text-white/70 hover:text-white hover:border-white/30 hover:bg-white/10 transition-all"
+                  aria-label="Webnox Studios Instagram"
+                  title="Instagram (@webnoxstudios)"
+                >
+                  <Instagram className="h-4 w-4" />
+                </a>
+                <a
+                  href="https://www.linkedin.com/company/webnoxstudios"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="p-2.5 rounded-full border border-white/10 bg-white/5 text-white/70 hover:text-white hover:border-white/30 hover:bg-white/10 transition-all"
+                  aria-label="Webnox Studios LinkedIn"
+                  title="LinkedIn (Webnox Studios)"
+                >
+                  <Linkedin className="h-4 w-4" />
+                </a>
+              </div>
             </div>
 
             {/* Pages Navigation */}
@@ -163,15 +227,35 @@ export default function Layout() {
               </ul>
             </div>
 
-            {/* Legal Links */}
+            {/* Social & Legal Links */}
             <div className="space-y-3">
               <p className="font-mono text-xs uppercase tracking-[0.2em] text-white/50">
-                Legal & Governance
+                Social Networks
               </p>
               <ul className="space-y-2 text-sm text-white/70">
-                <li><Link to="/terms" className="hover:text-white transition-colors">Terms & Conditions</Link></li>
-                <li><Link to="/terms#data-privacy" className="hover:text-white transition-colors">Privacy & Data Consent</Link></li>
-                <li><Link to="/terms#ip" className="hover:text-white transition-colors">Intellectual Property</Link></li>
+                <li>
+                  <a
+                    href="https://www.instagram.com/webnoxstudios?knvt=MWtzbm9tMXhpMTRveA%3D%3D"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 hover:text-white transition-colors"
+                  >
+                    <Instagram className="h-3.5 w-3.5 text-pink-400" />
+                    <span>Instagram</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.linkedin.com/company/webnoxstudios"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 hover:text-white transition-colors"
+                  >
+                    <Linkedin className="h-3.5 w-3.5 text-blue-400" />
+                    <span>LinkedIn</span>
+                  </a>
+                </li>
+                <li className="pt-2"><Link to="/terms" className="hover:text-white transition-colors">Terms & Conditions</Link></li>
               </ul>
             </div>
           </div>

@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import MarkerText from "@/components/kit/MarkerText";
 import { useSiteForm } from "@/components/kit/submitForm";
-import { Send, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
+import { Send, CheckCircle2, AlertCircle, Loader2, Instagram, Linkedin } from "lucide-react";
 
 type ContactSpotlightRoomProps = {
   label: string;
@@ -258,6 +258,28 @@ const ContactSpotlightRoom = ({ label, title, description, email, roomSrc, roomA
                 </div>
               </form>
             )}
+
+            <div className="flex flex-wrap items-center justify-center gap-4 pt-6 mt-6 border-t border-white/10">
+              <span className="text-xs font-mono text-white/40 uppercase tracking-wider">Follow Webnox:</span>
+              <a
+                href="https://www.instagram.com/webnoxstudios?knvt=MWtzbm9tMXhpMTRveA%3D%3D"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs text-white/80 transition-all duration-300 hover:border-white/30 hover:bg-white/10 hover:text-white"
+              >
+                <Instagram className="h-3.5 w-3.5 text-pink-400" />
+                <span>Instagram</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/company/webnoxstudios"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-xs text-white/80 transition-all duration-300 hover:border-white/30 hover:bg-white/10 hover:text-white"
+              >
+                <Linkedin className="h-3.5 w-3.5 text-blue-400" />
+                <span>LinkedIn</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
