@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import MarkerText from "@/components/kit/MarkerText";
+import SeoHead from "@/components/seo/SeoHead";
 import { Check, ArrowRight, HelpCircle, ChevronDown, Sparkles, ShieldCheck, Zap } from "lucide-react";
 
 export default function PricingPage() {
@@ -84,6 +85,10 @@ export default function PricingPage() {
 
   return (
     <div className="min-h-screen bg-black text-white pt-28 pb-20 px-6 md:px-12 relative overflow-hidden">
+      <SeoHead
+        title="Pricing Plans | Webnox Studios - Transparent Web Design Packages"
+        description="Explore Webnox Studios transparent pricing plans: Base Plan ($799), Small Business Plan ($2,499), and Enterprise Plan ($4,999). 100% SEO, AEO, and GEO optimized."
+      />
       {/* Grid pattern background */}
       <div className="pointer-events-none absolute inset-0 [background-image:linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] [background-size:32px_32px] [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_85%)]" />
 

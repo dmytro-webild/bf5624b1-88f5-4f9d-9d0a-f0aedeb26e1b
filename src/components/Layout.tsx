@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Outlet, Link, useLocation } from "react-router-dom";
 import CookieConsent from "./CookieConsent";
+import WebnoxLogo from "./ui/Logo";
 import { Menu, X, ArrowRight } from "lucide-react";
 
 function ScrollToTop() {
@@ -45,12 +46,10 @@ export default function Layout() {
           {/* Brand Logo */}
           <Link
             to="/"
-            className="flex items-center gap-2 group text-white font-(family-name:--font-heading) text-xl md:text-2xl tracking-tight transition-opacity duration-200 hover:opacity-90"
+            className="flex items-center gap-2 group text-white tracking-tight transition-opacity duration-200 hover:opacity-90"
+            aria-label="Webnox Studios Home Page"
           >
-            <div className="h-7 w-7 rounded-full border border-white/30 bg-white/10 flex items-center justify-center text-xs font-mono group-hover:border-white transition-colors">
-              W
-            </div>
-            <span className="font-medium">Webnox Studios</span>
+            <WebnoxLogo className="h-6 md:h-7 w-auto" variant="dark" showText={true} />
           </Link>
 
           {/* Desktop Navigation Links */}
@@ -131,14 +130,11 @@ export default function Layout() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
             {/* Brand column */}
             <div className="space-y-4 md:col-span-1">
-              <Link to="/" className="flex items-center gap-2 text-white font-(family-name:--font-heading) text-2xl">
-                <div className="h-7 w-7 rounded-full border border-white/30 bg-white/10 flex items-center justify-center text-xs font-mono">
-                  W
-                </div>
-                <span>Webnox Studios</span>
+              <Link to="/" className="flex items-center gap-2 text-white" aria-label="Webnox Studios Home Page">
+                <WebnoxLogo className="h-7 w-auto" variant="dark" showText={true} />
               </Link>
               <p className="text-xs text-white/60 leading-relaxed font-sans max-w-xs">
-                A web design studio. We build websites people fall into. High-craft art direction and 60fps motion engineering.
+                Webnox Studios is a premium web design and digital engineering agency. We craft high-performance 3D web experiences optimized for conversion, SEO, AEO, and GEO.
               </p>
             </div>
 

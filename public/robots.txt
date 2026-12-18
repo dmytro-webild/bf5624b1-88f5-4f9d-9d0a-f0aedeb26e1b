@@ -1,0 +1,6 @@
+# robots.txt for Webnox Studios
+User-agent: *
+Allow: /
+
+# Sitemap URL
+Sitemap: https://webnoxstudios.com/sitemap.xml
